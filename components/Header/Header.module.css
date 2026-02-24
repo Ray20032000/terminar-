@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --cor-cabecalho: rgb(255 255 255);
+}
+
+* {
+    font-family: "Roboto", sans-serif;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+                                                                                                                          }
+.claro {
+    background: var(--cor-cabecalho);
+    color: black;
+    width: 1459px;
+}
+
+.escuro {
+    background: #000;
+    color: white;
+}
+
+.botao {
+    color: #e5e3e3;
+    background: #282853;
+    border-radius: 15px;
+}
+
+.pesquisa {
+    height: 10px;
+    width: 800px;
+    border-radius: 15px;
+    border: #ebebeb 1px solid;
+    padding: 10px;
+}
+
+.lupa {
+    width: 15px;
+}
+
+.arredonda {
+    border-radius: 30px;
+}
+
+.logo {
+    padding: 20px;
+    width: 30px;
+}
+
+.botoes {
+    position: relative;
+    display: flex;
+    padding: 5px;
+    left: 900px;
+    width: 400px;
+    bottom: 50px;
+}
+
+.move{
+    position: absolute;
+    display: flex;
+    left: 400px;
+    bottom: 680px;
+}
+
+.logo_escrita {
+    display: flex;
+    position: relative;
+    left: 60px;
+    bottom: 60px;
+}
+
+.butao {
+    padding: 10px;
+    color: #282853;
+}
+
+
